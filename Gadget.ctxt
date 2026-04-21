@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Gadget
+comment0.text=\r\n\ The\ Gadget\ class\ represents\ a\ gadget\ item\ with\ basic\ attributes\r\n\ such\ as\ model,\ price,\ weight,\ and\ size.\r\n\ \r\n\ @author\ David\ Kuzelewski\r\n\ @StudentID\ 20518161\r\n
+comment1.params=model\ price\ weight\ size
+comment1.target=Gadget(java.lang.String,\ double,\ int,\ java.lang.String)
+comment1.text=\r\n\ Constructor\ for\ the\ Gadget\ class.\r\n\ Initializes\ the\ gadget\ with\ values\ provided\ by\ the\ user.\r\n\ \r\n\ @param\ model\ \ The\ model\ name\ of\ the\ gadget\r\n\ @param\ price\ \ The\ price\ of\ the\ gadget\ in\ pounds\ (\u00A3)\r\n\ @param\ weight\ The\ weight\ of\ the\ gadget\ in\ grams\ (g)\r\n\ @param\ size\ \ \ The\ size\ of\ the\ gadget\ in\ millimetres\ (mm)\r\n
+comment2.params=
+comment2.target=java.lang.String\ getModel()
+comment2.text=\r\n\ Returns\ the\ model\ of\ the\ gadget.\r\n\ @return\ model\ name\ thats\ a\ string\r\n
+comment3.params=
+comment3.target=double\ getPrice()
+comment3.text=\r\n\ Returns\ the\ price\ of\ the\ gadget.\r\n\ @return\ price\ in\ pounds\ (\u00A3)\ thats\ a\ double\ to\ allow\ for\ the\ anthing\ after\ the\ dot\ \r\n
+comment4.params=
+comment4.target=int\ getWeight()
+comment4.text=\r\n\ Returns\ the\ weight\ of\ the\ gadget.\r\n\ @return\ weight\ in\ grams\ (g)\ thats\ an\ integer\ ecause\ that\ what\ the\ brief\ stated\r\n
+comment5.params=
+comment5.target=java.lang.String\ getSize()
+comment5.text=\r\n\ Returns\ the\ size\ of\ the\ gadget.\r\n\ @return\ size\ in\ millimetres\ (mm)\ because\ that\ is\ what\ the\ brief\ stated\ \r\n
+comment6.params=
+comment6.target=void\ display()
+comment6.text=\r\n\ Displays\ all\ details\ of\ the\ gadget\ to\ the\ console\ so\ that\ i\ know\ it\ works\ before\ coding\ the\ gui\ and\ reusing\ this\ code\ so\ that\ i\ caneasily\ \ call\ it\ to\ display\ the\ items\ .\r\n
+numComments=7
